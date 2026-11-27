@@ -3,7 +3,19 @@
 
 Writes the entry text to entry.txt under MAKEFUN_OUTPUT_DIR
 (default /output), with no trailing newline.
-Gate: UTF-8 text, 1 to 240 characters, single line, not only whitespace.
+
+Gate (from the contest RULES.txt): /output/entry.txt must be UTF-8 text
+of 1 to 240 characters, a single line, and not only whitespace. The
+self-check asserts in main() enforce exactly that before writing.
+
+Why this line fits the brief: the contest asks for the Moon's first
+words after eons of silence. The entry gives the Moon a voice that is
+ancient and unimpressed -- it opens with the scale of its patience
+("Four billion years I listened in silence"), invites the reader in
+("You want my first words?"), and then deflates humanity's
+self-importance with the punchline: the tides, the most famous thing
+the Moon "does" for us, were never about us at all. It reads as the
+Moon answering back, not a human describing the Moon.
 """
 
 import os
